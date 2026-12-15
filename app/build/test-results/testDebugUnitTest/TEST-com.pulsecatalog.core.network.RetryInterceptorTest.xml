@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.pulsecatalog.core.network.RetryInterceptorTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-15T09:45:39" hostname="Mac.lan" time="0.017">
+  <properties/>
+  <testcase name="recovers from a transient IOException" classname="com.pulsecatalog.core.network.RetryInterceptorTest" time="0.003"/>
+  <testcase name="simulated network failure is retried and then surfaced" classname="com.pulsecatalog.core.network.RetryInterceptorTest" time="0.001"/>
+  <testcase name="does not retry non-idempotent requests" classname="com.pulsecatalog.core.network.RetryInterceptorTest" time="0.002"/>
+  <testcase name="retries transient 5xx with exponential backoff until success" classname="com.pulsecatalog.core.network.RetryInterceptorTest" time="0.005"/>
+  <testcase name="rejects a negative retry budget" classname="com.pulsecatalog.core.network.RetryInterceptorTest" time="0.001"/>
+  <testcase name="does not retry client errors" classname="com.pulsecatalog.core.network.RetryInterceptorTest" time="0.002"/>
+  <testcase name="returns the last response once retries are exhausted" classname="com.pulsecatalog.core.network.RetryInterceptorTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

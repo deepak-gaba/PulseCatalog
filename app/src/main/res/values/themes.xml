@@ -1,0 +1,4 @@
+<resources>
+    <color name="ic_launcher_background">#3949AB</color>
+    <style name="Theme.PulseCatalog" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>

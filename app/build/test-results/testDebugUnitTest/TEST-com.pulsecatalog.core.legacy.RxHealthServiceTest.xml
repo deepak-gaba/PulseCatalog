@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.pulsecatalog.core.legacy.RxHealthServiceTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-15T09:45:39" hostname="Mac.lan" time="0.167">
+  <properties/>
+  <testcase name="transport failures become an unhealthy report instead of an error" classname="com.pulsecatalog.core.legacy.RxHealthServiceTest" time="0.107"/>
+  <testcase name="reports degraded with the status message on non-2xx" classname="com.pulsecatalog.core.legacy.RxHealthServiceTest" time="0.012"/>
+  <testcase name="reports healthy on 2xx" classname="com.pulsecatalog.core.legacy.RxHealthServiceTest" time="0.002"/>
+  <testcase name="bridges to coroutines with await" classname="com.pulsecatalog.core.legacy.RxHealthServiceTest" time="0.046"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.pulsecatalog.feature.catalog.CatalogViewModelTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-15T09:45:40" hostname="Mac.lan" time="0.634">
+  <properties/>
+  <testcase name="clicking a product emits a one-time navigation effect" classname="com.pulsecatalog.feature.catalog.CatalogViewModelTest" time="0.589"/>
+  <testcase name="sync failure with cached data keeps the list and shows the stale banner" classname="com.pulsecatalog.feature.catalog.CatalogViewModelTest" time="0.005"/>
+  <testcase name="pull to refresh flags the indicator only while the refresh is running" classname="com.pulsecatalog.feature.catalog.CatalogViewModelTest" time="0.011"/>
+  <testcase name="losing connectivity shows the offline banner" classname="com.pulsecatalog.feature.catalog.CatalogViewModelTest" time="0.004"/>
+  <testcase name="search is debounced so only the settled query hits the network and cache" classname="com.pulsecatalog.feature.catalog.CatalogViewModelTest" time="0.008"/>
+  <testcase name="selecting the active category again clears the filter" classname="com.pulsecatalog.feature.catalog.CatalogViewModelTest" time="0.005"/>
+  <testcase name="sync failure with an empty cache shows a full screen error, and retry recovers" classname="com.pulsecatalog.feature.catalog.CatalogViewModelTest" time="0.005"/>
+  <testcase name="initial load shows shimmer, then cached products once the sync completes" classname="com.pulsecatalog.feature.catalog.CatalogViewModelTest" time="0.005"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

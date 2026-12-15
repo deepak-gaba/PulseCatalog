@@ -1,0 +1,39 @@
+# Overrides on top of detekt's default config (buildUponDefaultConfig = true).
+build:
+  maxIssues: 0
+
+complexity:
+  LongParameterList:
+    functionThreshold: 8
+    constructorThreshold: 8
+    ignoreDefaultParameters: true
+    ignoreAnnotated: ['Composable']
+  LongMethod:
+    ignoreAnnotated: ['Composable']
+  TooManyFunctions:
+    thresholdInInterfaces: 12
+    ignoreAnnotatedFunctions: ['Composable']
+
+naming:
+  MatchingDeclarationName:
+    # Feature *Navigation.kt files pair a route type with its NavGraphBuilder/NavController extensions.
+    excludes: ['**/*Navigation.kt']
+  FunctionNaming:
+    ignoreAnnotated: ['Composable']
+  TopLevelPropertyNaming:
+    constantPattern: '[A-Z][A-Za-z0-9_]*'
+
+style:
+  MagicNumber:
+    ignorePropertyDeclaration: true
+    ignoreCompanionObjectPropertyDeclaration: true
+    ignoreAnnotated: ['Composable', 'Preview']
+    excludes: ['**/test/**', '**/theme/**']
+  UnusedPrivateMember:
+    ignoreAnnotated: ['Preview']
+  MaxLineLength:
+    maxLineLength: 120
+  ReturnCount:
+    max: 3
+  LoopWithTooManyJumpStatements:
+    maxJumpCount: 2
